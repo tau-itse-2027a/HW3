@@ -50,7 +50,7 @@ public class Polynomial {
 	 * @pre: n >= 0
 	 */
 	public double getCoefficient(int n) {
-		if (n < this.polynomial.length){
+		if (n < this.polynomial.length) {
 			return this.polynomial[n];
 		}
 		return 0.0;
@@ -63,7 +63,14 @@ public class Polynomial {
 	 * @pre: n >= 0
 	 */
 	public void setCoefficient(int n, double c) {
-		// TODO (Question 2): implement
+		if (n >= this.polynomial.length){
+			double[] larger = java.util.Arrays.copyOf(this.polynomial, n+1);
+			larger[n+1] = c;
+			this.polynomial = larger;
+		}
+		else{
+			this.polynomial[n+1] = c;
+		}
 	}
 
 	/*
