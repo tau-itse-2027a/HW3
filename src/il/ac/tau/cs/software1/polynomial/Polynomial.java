@@ -65,7 +65,7 @@ public class Polynomial {
 	public void setCoefficient(int n, double c) {
 		if (n >= this.polynomial.length){
 			double[] larger = java.util.Arrays.copyOf(this.polynomial, n+1);
-			larger[n+1] = c;
+			larger[n] = c;
 			this.polynomial = larger;
 		}
 		else{
