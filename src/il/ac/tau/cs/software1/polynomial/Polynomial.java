@@ -80,7 +80,7 @@ public class Polynomial {
 	 */
 	public Polynomial adds(Polynomial polynomial) {
 		int maxDegree = Math.max(polynomial.getDegree(), this.getDegree());
-		double[] resultPolynomial = new double[maxDegree];
+		double[] resultPolynomial = new double[maxDegree+1];
 		for (int i = 0; i <= maxDegree; i++){
 			resultPolynomial[i] = this.getCoefficient(i) + polynomial.getCoefficient(i);
 		}
