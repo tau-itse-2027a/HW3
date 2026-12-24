@@ -69,7 +69,7 @@ public class Polynomial {
 			this.polynomial = larger;
 		}
 		else{
-			this.polynomial[n+1] = c;
+			this.polynomial[n] = c;
 		}
 	}
 
