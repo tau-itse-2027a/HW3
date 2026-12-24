@@ -79,8 +79,13 @@ public class Polynomial {
 	 * @post: this polynomial and the given polynomial are not changed
 	 */
 	public Polynomial adds(Polynomial polynomial) {
-		// TODO (Question 3): implement
-		return null;
+		int maxDegree = Math.max(polynomial.getDegree(), this.getDegree());
+		double[] resultPolynomial = new double[maxDegree];
+		for (int i = 0; i <= maxDegree; i++){
+			resultPolynomial[i] = this.getCoefficient(i) + polynomial.getCoefficient(i);
+		}
+		Polynomial newPolynomial = new Polynomial(resultPolynomial);
+		return newPolynomial;
 	}
 
 	/*
